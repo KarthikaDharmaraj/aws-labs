@@ -1,0 +1,11 @@
+# Terraform working files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Personal values (my IP address)
+*.tfvars
+
+# Keys - never commit
+*.pem
